@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G. Sandhiya - Naan Mudhalvan</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+        }
+        .container-bg {
+            background: linear-gradient(to right, #6EE7B7, #3B82F6, #9333EA);
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 4px;
+            background-color: #3B82F6;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <!-- Main Container -->
+    <div class="w-full max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 p-6 md:p-12 container-bg rounded-3xl shadow-2xl">
+
+        <!-- Left Column (Profile & Contact) -->
+        <div class="md:col-span-1 flex flex-col items-center justify-center space-y-6">
+            <div class="w-32 h-32 rounded-full bg-white flex items-center justify-center overflow-hidden border-4 border-white shadow-lg">
+                <i class="fa-solid fa-user text-5xl text-gray-400"></i>
+            </div>
+            <h1 class="text-4xl font-extrabold text-white text-center tracking-wide">G. Sandhiya</h1>
+            <p class="text-lg text-white font-semibold text-center">Computer Science Department</p>
+            
+            <!-- Email Card -->
+            <div class="w-full card p-6 text-center">
+                <h2 class="text-xl font-bold mb-2 text-gray-800">Contact</h2>
+                <a href="mailto:sandhiyasandhiya07944@gmail.com" class="text-blue-600 hover:text-blue-800 font-medium break-words">
+                    <i class="fa-solid fa-envelope mr-2"></i>sandhiyasandhiya07944@gmail.com
+                </a>
+            </div>
+        </div>
+
+        <!-- Right Column (Details) -->
+        <div class="md:col-span-2 space-y-6">
+
+            <!-- About Section (renamed from profit) -->
+            <div class="card p-6">
+                <h2 class="section-title text-2xl font-bold mb-4 text-gray-800">About Me</h2>
+                <p class="text-gray-600 leading-relaxed">
+                    A passionate Computer Science student from the Naan Mudhalvan initiative, dedicated to leveraging technology to solve real-world problems. I am a quick learner with a keen interest in web development and data structures. This portfolio showcases my journey and key skills acquired through my academic and personal projects.
+                </p>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="card p-6">
+                <h2 class="section-title text-2xl font-bold mb-4 text-gray-800">Skills</h2>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-blue-200 text-blue-800 text-sm font-semibold px-4 py-2 rounded-full">Web Development</span>
+                    <span class="bg-green-200 text-green-800 text-sm font-semibold px-4 py-2 rounded-full">Python</span>
+                    <span class="bg-purple-200 text-purple-800 text-sm font-semibold px-4 py-2 rounded-full">Data Structures</span>
+                    <span class="bg-yellow-200 text-yellow-800 text-sm font-semibold px-4 py-2 rounded-full">JavaScript</span>
+                    <span class="bg-pink-200 text-pink-800 text-sm font-semibold px-4 py-2 rounded-full">HTML & CSS</span>
+                    <span class="bg-orange-200 text-orange-800 text-sm font-semibold px-4 py-2 rounded-full">Problem Solving</span>
+                </div>
+            </div>
+
+            <!-- Projects Section -->
+            <div class="card p-6">
+                <h2 class="section-title text-2xl font-bold mb-4 text-gray-800">Projects</h2>
+                <ul class="space-y-4">
+                    <li class="p-4 bg-gray-50 rounded-lg">
+                        <h3 class="font-semibold text-lg text-gray-700">Online Learning Platform</h3>
+                        <p class="text-gray-500 text-sm mt-1">A full-stack web application for students to access course materials and quizzes. Developed using HTML, CSS, JavaScript, and a backend framework.</p>
+                    </li>
+                    <li class="p-4 bg-gray-50 rounded-lg">
+                        <h3 class="font-semibold text-lg text-gray-700">Data Analysis Tool</h3>
+                        <p class="text-gray-500 text-sm mt-1">A Python-based tool to analyze and visualize datasets, helping in understanding trends and patterns. Used libraries like Pandas and Matplotlib.</p>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- "Show More" Section -->
+            <div class="card p-6 flex justify-center">
+                <button id="showMoreButton" class="bg-indigo-600 text-white font-bold py-3 px-6 rounded-full shadow-lg hover:bg-indigo-700 transition duration-300 transform hover:scale-105">
+                    Show More Details <i class="fa-solid fa-arrow-down ml-2"></i>
+                </button>
+            </div>
+            
+            <!-- Hidden Details Section -->
+            <div id="hiddenDetails" class="card p-6 hidden">
+                <h2 class="section-title text-2xl font-bold mb-4 text-gray-800">Personal Details</h2>
+                <ul class="text-gray-600 space-y-2">
+                    <li><span class="font-semibold text-gray-800">Date of Birth:</span> DD-MM-YYYY</li>
+                    <li><span class="font-semibold text-gray-800">Location:</span> Tamil Nadu, India</li>
+                    <li><span class="font-semibold text-gray-800">Naan Mudhalvan ID:</span> NMD-XXXX</li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+
+    <script>
+        // Get the button and the hidden details container
+        const showMoreButton = document.getElementById('showMoreButton');
+        const hiddenDetails = document.getElementById('hiddenDetails');
+
+        // Add a click event listener to the button
+        showMoreButton.addEventListener('click', () => {
+            // Toggle the 'hidden' class on the details container
+            hiddenDetails.classList.toggle('hidden');
+
+            // Change the button text and icon based on visibility
+            if (hiddenDetails.classList.contains('hidden')) {
+                showMoreButton.innerHTML = 'Show More Details <i class="fa-solid fa-arrow-down ml-2"></i>';
+            } else {
+                showMoreButton.innerHTML = 'Show Less Details <i class="fa-solid fa-arrow-up ml-2"></i>';
+            }
+        });
+    </script>
+
+</body>
+</html>
